@@ -205,7 +205,7 @@ function PracticeTab({ isDarkMode, setIsDarkMode, hardcoreMode }: { isDarkMode: 
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [selectedVoice, setSelectedVoice] = useState<SpeechSynthesisVoice | null>(null);
   const [keyboardShortcutsEnabled, setKeyboardShortcutsEnabled] = useState(true);
-  const [repeatKey, setRepeatKey] = useState(() => localStorage.getItem('repeatKey') || 'r');
+  const [repeatKey, setRepeatKey] = useState(() => localStorage.getItem('repeatKey') || 'ArrowUp');
   const [skipKey, setSkipKey] = useState(() => localStorage.getItem('skipKey') || 'ArrowDown');
   const [favoriteKey, setFavoriteKey] = useState(() => localStorage.getItem('favoriteKey') || 'F2');
   const [settingKey, setSettingKey] = useState<'repeat' | 'skip' | 'favorite' | null>(null);
